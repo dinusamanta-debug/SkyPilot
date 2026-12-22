@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SkyPilot</string>
+    <string name="accessibility_service_label">SkyPilot Screen Agent</string>
+    <string name="accessibility_service_description">Lets SkyPilot read the active screen layout, capture temporary frames in memory, and tap, scroll, or type when you ask it to help. You can stop it instantly anytime.</string>
+    <string name="overlay_channel_name">SkyPilot Active Session</string>
+    <string name="overlay_channel_desc">Shows when SkyPilot is listening or controlling your screen, with an instant Stop action.</string>
+</resources>
